@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daminou Keys</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="brand">Daminou <span>Keys</span></h1>
+      <button
+        id="settingsBtn"
+        class="icon-btn"
+        type="button"
+        title="Settings"
+        aria-label="Settings"
+      >
+        &#8942;
+      </button>
+    </header>
+
+    <section class="add">
+      <input
+        id="siteInput"
+        class="site-input"
+        type="text"
+        placeholder="Site, e.g. claude.ai"
+        autocomplete="off"
+        spellcheck="false"
+      />
+
+      <div class="combo-row">
+        <div class="capture" id="fromCapture" tabindex="0" data-empty>
+          Click, press keys…
+        </div>
+        <span class="arrow">&rarr;</span>
+        <div class="capture" id="toCapture" tabindex="0" data-empty>
+          None (click to set a target)
+        </div>
+      </div>
+
+      <button id="addBtn" class="btn btn-primary">Add rule</button>
+      <p id="msg" class="msg" hidden></p>
+    </section>
+
+    <h2 class="section-title sortable" id="rulesHeader" title="Click to sort by name">
+      Rules
+    </h2>
+    <ul id="list" class="list"></ul>
+    <p id="empty" class="empty" hidden>No rules yet.</p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daminou Block</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="brand">Daminou <span>Block</span></h1>
+      <button
+        id="settingsBtn"
+        class="icon-btn"
+        type="button"
+        title="Settings"
+        aria-label="Settings"
+      >
+        &#8942;
+      </button>
+    </header>
+
+    <form id="addForm" class="add-row">
+      <input
+        id="domainInput"
+        type="text"
+        placeholder="example.com or example.com/path/"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <button type="submit" class="btn">Add</button>
+    </form>
+
+    <p id="msg" class="msg" hidden></p>
+
+    <h2 class="section-title">Blocked sites</h2>
+    <ul id="list" class="list"></ul>
+    <p id="empty" class="empty" hidden>No sites blocked yet.</p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
