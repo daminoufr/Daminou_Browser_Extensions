@@ -33,5 +33,7 @@ different one, or into nothing at all.
 
 ## License
 
-See each extension's folder for details. Placeholder icons ship with the MVP —
-replace with final brand art before any store submission.
+Released under the [MIT License](LICENSE) — © 2026 Damien Loison.
+
+Placeholder icons ship with the MVP — replace with final brand art before any
+store submission.
